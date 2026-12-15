@@ -1,0 +1,10 @@
+{
+  "name": "ghost-light",
+  "version": "1.0.0",
+  "description": "A line-running app for actors: it reads the other parts aloud and listens for your cue.",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
